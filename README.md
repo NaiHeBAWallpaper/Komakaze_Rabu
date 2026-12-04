@@ -1,3 +1,5 @@
+![Komakaze Rabu wallpaper preview](assets/loading.jpg)
+
 # Komakaze Rabu
 
 A Blue Archive web wallpaper for Wallpaper Engine.
